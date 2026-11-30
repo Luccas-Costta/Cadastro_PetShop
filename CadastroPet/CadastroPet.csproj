@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{74AE8AB1-7996-4000-99CF-1F7558DBF0FD}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>CadastroPet</RootNamespace>
+    <AssemblyName>CadastroPet</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Classes\Categoria.cs" />
+    <Compile Include="Classes\Especies.cs" />
+    <Compile Include="Classes\Interfaces.cs" />
+    <Compile Include="Controller\CtrlCategorias.cs" />
+    <Compile Include="Controller\Controller.cs" />
+    <Compile Include="Controller\CtrlEspecies.cs" />
+    <Compile Include="Controller\CtrlPets.cs" />
+    <Compile Include="Dao\Dao.cs" />
+    <Compile Include="Dao\DaoCategorias.cs" />
+    <Compile Include="Dao\DaoEspecies.cs" />
+    <Compile Include="Dao\DaoPets.cs" />
+    <Compile Include="Model\Cadastro\FrmCadastro.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Model\Cadastro\FrmCadastro.Designer.cs">
+      <DependentUpon>FrmCadastro.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Cadastro\FrmCadCategoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Model\Cadastro\FrmCadCategoria.Designer.cs">
+      <DependentUpon>FrmCadCategoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Cadastro\FrmCadEspecies.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Model\Cadastro\FrmCadEspecies.Designer.cs">
+      <DependentUpon>FrmCadEspecies.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Cadastro\FrmCadPets.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Model\Cadastro\FrmCadPets.Designer.cs">
+      <DependentUpon>FrmCadPets.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Consulta\FrmConCategoria.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Model\Consulta\FrmConCategoria.Designer.cs">
+      <DependentUpon>FrmConCategoria.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Consulta\FrmConEspecies.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Model\Consulta\FrmConEspecies.Designer.cs">
+      <DependentUpon>FrmConEspecies.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Consulta\FrmConPets.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Model\Consulta\FrmConPets.Designer.cs">
+      <DependentUpon>FrmConPets.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Consulta\FrmConsulta.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Model\Consulta\FrmConsulta.Designer.cs">
+      <DependentUpon>FrmConsulta.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Base\FrmPai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Model\Base\FrmPai.Designer.cs">
+      <DependentUpon>FrmPai.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Model\Base\FrmPrincipal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Model\Base\FrmPrincipal.Designer.cs">
+      <DependentUpon>FrmPrincipal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Classes\Pai.cs" />
+    <Compile Include="Classes\Pets.cs" />
+    <Compile Include="Classes\Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Model\Cadastro\FrmCadastro.resx">
+      <DependentUpon>FrmCadastro.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Model\Base\FrmPai.resx">
+      <DependentUpon>FrmPai.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Model\Base\FrmPrincipal.resx">
+      <DependentUpon>FrmPrincipal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Model\Cadastro\FrmCadCategoria.resx">
+      <DependentUpon>FrmCadCategoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Model\Cadastro\FrmCadEspecies.resx">
+      <DependentUpon>FrmCadEspecies.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Model\Cadastro\FrmCadPets.resx">
+      <DependentUpon>FrmCadPets.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Model\Consulta\FrmConCategoria.resx">
+      <DependentUpon>FrmConCategoria.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Model\Consulta\FrmConEspecies.resx">
+      <DependentUpon>FrmConEspecies.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Model\Consulta\FrmConPets.resx">
+      <DependentUpon>FrmConPets.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Model\Consulta\FrmConsulta.resx">
+      <DependentUpon>FrmConsulta.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
