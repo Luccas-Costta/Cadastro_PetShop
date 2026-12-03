@@ -13,7 +13,6 @@ namespace CadastroPet.Model
     public partial class FrmCadPets : CadastroPet.Model.FrmCadastro
     {
         private CtrlPets aCtrlPets;
-        private CtrlCategorias aCtrlCategoria;
         private Pets oPet;
         private FrmConCategoria aFrmConCategorias;
 
@@ -26,10 +25,9 @@ namespace CadastroPet.Model
             oPet = (Pets)obj;
             aCtrlPets = (CtrlPets)ctrl;
         }
-        public override void setFrmConsulta(object obj, object ctrl)
+        public override void setFrmConsulta(object obj)
         {
             aFrmConCategorias = (FrmConCategoria)obj;
-            aCtrlCategoria = (CtrlCategorias)ctrl;
         }
         public override void LimpaTxt()
         {
@@ -132,7 +130,7 @@ namespace CadastroPet.Model
             {
                 aCtrlPets = new CtrlPets();
             }
-            string msg = aCtrlPets.Salvar(oPet);
+            string msg = (btnSalvar.Text == "Deletar") ? aCtrlPets.Excluir(oPet) : aCtrlPets.Salvar(oPet);
             if (msg != null)
             {
                 MessageBox.Show(msg);

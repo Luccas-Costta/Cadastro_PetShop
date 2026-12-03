@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Linq;
 using System.Text;
@@ -10,15 +10,16 @@ namespace CadastroPet.Controller
     {
         public override string Salvar(object obj)
         {
-            return null;
+            try { new DaoPets().Salvar(obj); return null; }
+            catch (System.Exception ex) { return ex.Message; }
         }
         public override string CarregaObj(object obj)
         {
-            return null;
+            return new DaoPets().CarregaObj(obj);
         }
         public override string Excluir(object obj)
         {
-            return null;
+            return new DaoPets().Excluir(obj);
         }
         public override List<Object> Pesquisar(object obj)
         {
@@ -26,3 +27,5 @@ namespace CadastroPet.Controller
         }
     }
 }
+
+

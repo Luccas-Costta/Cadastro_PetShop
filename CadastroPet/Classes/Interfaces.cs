@@ -18,10 +18,6 @@ namespace CadastroPet.Classes
         protected FrmConEspecies oFrmConEspecies;
         protected FrmConPets oFrmConPets;
 
-        protected CtrlCategorias aCtrlCategorias;
-        protected CtrlEspecies aCtrlEspecies;
-        protected CtrlPets aCtrlPets;
-
         public Interfaces()
         {
             oFrmCadCategoria = new FrmCadCategoria();
@@ -31,16 +27,12 @@ namespace CadastroPet.Classes
             oFrmConEspecies = new FrmConEspecies();
             oFrmConPets = new FrmConPets();
 
-            aCtrlCategorias = new CtrlCategorias();
-            aCtrlEspecies = new CtrlEspecies();
-            aCtrlPets = new CtrlPets();
-
             oFrmConCategoria.setFrmCadastro(oFrmCadCategoria);
             oFrmConEspecies.setFrmCadastro(oFrmCadEspecies);
             oFrmConPets.setFrmCadastro(oFrmCadPets);
 
-            oFrmCadCategoria.setFrmConsulta(oFrmConEspecies, aCtrlEspecies);
-            oFrmCadPets.setFrmConsulta(oFrmConCategoria, aCtrlCategorias);
+            oFrmCadCategoria.setFrmConsulta(oFrmConEspecies);
+            oFrmCadPets.setFrmConsulta(oFrmConCategoria);
         }
         public void PecaCategoria(object obj, object ctrl)
         {

@@ -50,6 +50,10 @@
             this.lblCategoria = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
+            // txtCodigo
+            // 
+            this.txtCodigo.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
+            // 
             // contextMenuStrip1
             // 
             this.contextMenuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
@@ -58,10 +62,10 @@
             // 
             // btnPesquisar
             // 
-            this.btnPesquisar.Location = new System.Drawing.Point(514, 80);
-            this.btnPesquisar.Margin = new System.Windows.Forms.Padding(2);
+            this.btnPesquisar.Location = new System.Drawing.Point(685, 98);
+            this.btnPesquisar.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.btnPesquisar.Name = "btnPesquisar";
-            this.btnPesquisar.Size = new System.Drawing.Size(76, 23);
+            this.btnPesquisar.Size = new System.Drawing.Size(101, 28);
             this.btnPesquisar.TabIndex = 34;
             this.btnPesquisar.Text = "&Pesquisar";
             this.btnPesquisar.UseVisualStyleBackColor = true;
@@ -69,109 +73,106 @@
             // 
             // txtPeso
             // 
-            this.txtPeso.Location = new System.Drawing.Point(16, 80);
-            this.txtPeso.Margin = new System.Windows.Forms.Padding(2);
+            this.txtPeso.Location = new System.Drawing.Point(21, 98);
+            this.txtPeso.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtPeso.Name = "txtPeso";
-            this.txtPeso.Size = new System.Drawing.Size(60, 20);
+            this.txtPeso.Size = new System.Drawing.Size(79, 22);
             this.txtPeso.TabIndex = 33;
             // 
             // txtRaca
             // 
-            this.txtRaca.Location = new System.Drawing.Point(144, 80);
-            this.txtRaca.Margin = new System.Windows.Forms.Padding(2);
+            this.txtRaca.Location = new System.Drawing.Point(192, 98);
+            this.txtRaca.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtRaca.Name = "txtRaca";
-            this.txtRaca.Size = new System.Drawing.Size(224, 20);
+            this.txtRaca.Size = new System.Drawing.Size(297, 22);
             this.txtRaca.TabIndex = 32;
             // 
             // lblRaca
             // 
             this.lblRaca.AutoSize = true;
-            this.lblRaca.Location = new System.Drawing.Point(141, 62);
-            this.lblRaca.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lblRaca.Location = new System.Drawing.Point(188, 76);
             this.lblRaca.Name = "lblRaca";
-            this.lblRaca.Size = new System.Drawing.Size(33, 13);
+            this.lblRaca.Size = new System.Drawing.Size(40, 16);
             this.lblRaca.TabIndex = 31;
             this.lblRaca.Text = "Raça";
             // 
             // lblCor
             // 
             this.lblCor.AutoSize = true;
-            this.lblCor.Location = new System.Drawing.Point(453, 16);
-            this.lblCor.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lblCor.Location = new System.Drawing.Point(604, 20);
             this.lblCor.Name = "lblCor";
-            this.lblCor.Size = new System.Drawing.Size(23, 13);
+            this.lblCor.Size = new System.Drawing.Size(28, 16);
             this.lblCor.TabIndex = 30;
             this.lblCor.Text = "Cor";
             // 
             // lblPeso
             // 
             this.lblPeso.AutoSize = true;
-            this.lblPeso.Location = new System.Drawing.Point(13, 65);
-            this.lblPeso.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lblPeso.Location = new System.Drawing.Point(17, 80);
             this.lblPeso.Name = "lblPeso";
-            this.lblPeso.Size = new System.Drawing.Size(31, 13);
+            this.lblPeso.Size = new System.Drawing.Size(39, 16);
             this.lblPeso.TabIndex = 29;
             this.lblPeso.Text = "Peso";
             // 
             // txtNome
             // 
-            this.txtNome.Location = new System.Drawing.Point(136, 31);
-            this.txtNome.Margin = new System.Windows.Forms.Padding(2);
+            this.txtNome.Location = new System.Drawing.Point(181, 38);
+            this.txtNome.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtNome.Name = "txtNome";
-            this.txtNome.Size = new System.Drawing.Size(315, 20);
+            this.txtNome.Size = new System.Drawing.Size(419, 22);
             this.txtNome.TabIndex = 28;
             // 
             // lblNome
             // 
             this.lblNome.AutoSize = true;
-            this.lblNome.Location = new System.Drawing.Point(133, 16);
-            this.lblNome.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lblNome.Location = new System.Drawing.Point(177, 20);
             this.lblNome.Name = "lblNome";
-            this.lblNome.Size = new System.Drawing.Size(35, 13);
+            this.lblNome.Size = new System.Drawing.Size(44, 16);
             this.lblNome.TabIndex = 27;
             this.lblNome.Text = "Nome";
             // 
             // txtCor
             // 
-            this.txtCor.Location = new System.Drawing.Point(455, 31);
-            this.txtCor.Margin = new System.Windows.Forms.Padding(2);
+            this.txtCor.Location = new System.Drawing.Point(607, 38);
+            this.txtCor.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtCor.Name = "txtCor";
-            this.txtCor.Size = new System.Drawing.Size(134, 20);
+            this.txtCor.Size = new System.Drawing.Size(177, 22);
             this.txtCor.TabIndex = 26;
             // 
             // dataNascimento
             // 
-            this.dataNascimento.Location = new System.Drawing.Point(17, 129);
-            this.dataNascimento.Margin = new System.Windows.Forms.Padding(2);
+            this.dataNascimento.Location = new System.Drawing.Point(23, 159);
+            this.dataNascimento.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.dataNascimento.Name = "dataNascimento";
-            this.dataNascimento.Size = new System.Drawing.Size(223, 20);
+            this.dataNascimento.Size = new System.Drawing.Size(296, 22);
             this.dataNascimento.TabIndex = 36;
             // 
             // lblNascimento
             // 
             this.lblNascimento.AutoSize = true;
-            this.lblNascimento.Location = new System.Drawing.Point(14, 114);
-            this.lblNascimento.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lblNascimento.Location = new System.Drawing.Point(19, 140);
             this.lblNascimento.Name = "lblNascimento";
-            this.lblNascimento.Size = new System.Drawing.Size(63, 13);
+            this.lblNascimento.Size = new System.Drawing.Size(79, 16);
             this.lblNascimento.TabIndex = 38;
             this.lblNascimento.Text = "Nascimento";
             // 
             // lblSexo
             // 
             this.lblSexo.AutoSize = true;
-            this.lblSexo.Location = new System.Drawing.Point(246, 116);
+            this.lblSexo.Location = new System.Drawing.Point(328, 143);
+            this.lblSexo.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblSexo.Name = "lblSexo";
-            this.lblSexo.Size = new System.Drawing.Size(31, 13);
+            this.lblSexo.Size = new System.Drawing.Size(38, 16);
             this.lblSexo.TabIndex = 41;
             this.lblSexo.Text = "Sexo";
             // 
             // rdFeminino
             // 
             this.rdFeminino.AutoSize = true;
-            this.rdFeminino.Location = new System.Drawing.Point(327, 132);
+            this.rdFeminino.Location = new System.Drawing.Point(436, 162);
+            this.rdFeminino.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.rdFeminino.Name = "rdFeminino";
-            this.rdFeminino.Size = new System.Drawing.Size(67, 17);
+            this.rdFeminino.Size = new System.Drawing.Size(83, 20);
             this.rdFeminino.TabIndex = 40;
             this.rdFeminino.TabStop = true;
             this.rdFeminino.Text = "Feminino";
@@ -180,9 +181,10 @@
             // rdMasculino
             // 
             this.rdMasculino.AutoSize = true;
-            this.rdMasculino.Location = new System.Drawing.Point(248, 132);
+            this.rdMasculino.Location = new System.Drawing.Point(331, 162);
+            this.rdMasculino.Margin = new System.Windows.Forms.Padding(4, 4, 4, 4);
             this.rdMasculino.Name = "rdMasculino";
-            this.rdMasculino.Size = new System.Drawing.Size(73, 17);
+            this.rdMasculino.Size = new System.Drawing.Size(89, 20);
             this.rdMasculino.TabIndex = 39;
             this.rdMasculino.TabStop = true;
             this.rdMasculino.Text = "Masculino";
@@ -190,44 +192,42 @@
             // 
             // txtAltura
             // 
-            this.txtAltura.Location = new System.Drawing.Point(80, 80);
-            this.txtAltura.Margin = new System.Windows.Forms.Padding(2);
+            this.txtAltura.Location = new System.Drawing.Point(107, 98);
+            this.txtAltura.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtAltura.Name = "txtAltura";
-            this.txtAltura.Size = new System.Drawing.Size(60, 20);
+            this.txtAltura.Size = new System.Drawing.Size(79, 22);
             this.txtAltura.TabIndex = 43;
             // 
             // lblAltura
             // 
             this.lblAltura.AutoSize = true;
-            this.lblAltura.Location = new System.Drawing.Point(77, 65);
-            this.lblAltura.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lblAltura.Location = new System.Drawing.Point(103, 80);
             this.lblAltura.Name = "lblAltura";
-            this.lblAltura.Size = new System.Drawing.Size(34, 13);
+            this.lblAltura.Size = new System.Drawing.Size(41, 16);
             this.lblAltura.TabIndex = 42;
             this.lblAltura.Text = "Altura";
             // 
             // txtCategoria
             // 
-            this.txtCategoria.Location = new System.Drawing.Point(372, 80);
-            this.txtCategoria.Margin = new System.Windows.Forms.Padding(2);
+            this.txtCategoria.Location = new System.Drawing.Point(496, 98);
+            this.txtCategoria.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.txtCategoria.Name = "txtCategoria";
-            this.txtCategoria.Size = new System.Drawing.Size(138, 20);
+            this.txtCategoria.Size = new System.Drawing.Size(183, 22);
             this.txtCategoria.TabIndex = 45;
             // 
             // lblCategoria
             // 
             this.lblCategoria.AutoSize = true;
-            this.lblCategoria.Location = new System.Drawing.Point(369, 65);
-            this.lblCategoria.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
+            this.lblCategoria.Location = new System.Drawing.Point(492, 80);
             this.lblCategoria.Name = "lblCategoria";
-            this.lblCategoria.Size = new System.Drawing.Size(52, 13);
+            this.lblCategoria.Size = new System.Drawing.Size(66, 16);
             this.lblCategoria.TabIndex = 44;
             this.lblCategoria.Text = "Categoria";
             // 
             // FrmCadPets
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-            this.ClientSize = new System.Drawing.Size(600, 366);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.ClientSize = new System.Drawing.Size(800, 450);
             this.Controls.Add(this.txtCategoria);
             this.Controls.Add(this.lblCategoria);
             this.Controls.Add(this.txtAltura);
@@ -246,6 +246,7 @@
             this.Controls.Add(this.txtNome);
             this.Controls.Add(this.lblNome);
             this.Controls.Add(this.txtCor);
+            this.Margin = new System.Windows.Forms.Padding(5, 5, 5, 5);
             this.Name = "FrmCadPets";
             this.Load += new System.EventHandler(this.FrmCadPets_Load);
             this.Controls.SetChildIndex(this.btnSalvar, 0);

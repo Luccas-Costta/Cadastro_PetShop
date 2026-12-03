@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
@@ -25,9 +25,9 @@ namespace CadastroPet
                     if (aEspecie.Codigo == 0)
                     {
                         const string sql =
-                            "INSERT INTO Especies(Nome, Domestico, DataCad, UltAlt, CodUsu) " +
+                            "INSERT INTO Especies(Nome, Domestico) " +
                             "OUTPUT INSERTED.IDEspecies " +
-                            "VALUES(@nome, @domestico, GETDATE(), GETDATE(), @codusu)";
+                            "VALUES(@nome, @domestico)";
                         using (SqlCommand cmd = new SqlCommand(sql, cnn, tx))
                         {
                             AdicionarParametros(cmd, aEspecie);
@@ -37,8 +37,8 @@ namespace CadastroPet
                     else
                     {
                         const string sql =
-                            "UPDATE Especies SET Nome = @nome, Domestico = @domestico, " +
-                            "UltAlt = GETDATE(), CodUsu = @codusu WHERE IDEspecies = @codigo";
+                            "UPDATE Especies SET Nome = @nome, Domestico = @domestico " +
+                            "WHERE IDEspecies = @codigo";
                         using (SqlCommand cmd = new SqlCommand(sql, cnn, tx))
                         {
                             AdicionarParametros(cmd, aEspecie);
@@ -67,7 +67,7 @@ namespace CadastroPet
         {
             cmd.Parameters.Add("@nome", SqlDbType.VarChar, 50).Value = aEspecie.NomeEspecie;
             cmd.Parameters.Add("@domestico", SqlDbType.Bit).Value = aEspecie.Domestico;
-            cmd.Parameters.Add("@codusu", SqlDbType.Int).Value = aEspecie.CodigoUsuario;
+
         }
 
         public override string Excluir(object obj)
@@ -98,7 +98,7 @@ namespace CadastroPet
             Especies aEspecie = (Especies)obj;
 
             const string sql =
-                "SELECT IDEspecies, Nome, Domestico, DataCad, UltAlt, CodUsu " +
+                "SELECT IDEspecies, Nome, Domestico " +
                 "FROM Especies WHERE IDEspecies = @codigo";
             try
             {
@@ -115,9 +115,6 @@ namespace CadastroPet
                         aEspecie.Codigo = dr.GetInt32(dr.GetOrdinal("IDEspecies"));
                         aEspecie.NomeEspecie = dr.GetString(dr.GetOrdinal("Nome"));
                         aEspecie.Domestico = dr.GetBoolean(dr.GetOrdinal("Domestico"));
-                        aEspecie.DataCadastro = dr.GetDateTime(dr.GetOrdinal("DataCad"));
-                        aEspecie.UltimaAtualizacao = dr.GetDateTime(dr.GetOrdinal("UltAlt"));
-                        aEspecie.CodigoUsuario = dr.GetInt32(dr.GetOrdinal("CodUsu"));
                     }
                 }
                 return "";

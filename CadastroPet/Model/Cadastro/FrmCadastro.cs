@@ -42,7 +42,7 @@ namespace CadastroPet.Model
         {
 
         }
-        public virtual void setFrmConsulta(object obj, object ctrl)
+        public virtual void setFrmConsulta(object obj)
         {
 
         }

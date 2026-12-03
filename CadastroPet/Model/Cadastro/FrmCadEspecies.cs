@@ -25,10 +25,9 @@ namespace CadastroPet.Model
             aEspecie = (Especies)obj;
             aCtrlEspecie = (CtrlEspecies)ctrl;
         }
-        public override void setFrmConsulta(object obj, object ctrl)
+        public override void setFrmConsulta(object obj)
         {
             aFrmConEspecies = (FrmConEspecies)obj;
-            aCtrlEspecie = (CtrlEspecies)ctrl;
         }
         public override void LimpaTxt()
         {
@@ -97,7 +96,7 @@ namespace CadastroPet.Model
             {
                 aCtrlEspecie = new CtrlEspecies();
             }
-            string msg = aCtrlEspecie.Salvar(aEspecie);
+            string msg = (btnSalvar.Text == "Deletar") ? aCtrlEspecie.Excluir(aEspecie) : aCtrlEspecie.Salvar(aEspecie);
             if (msg != null)
             {
                 MessageBox.Show(msg);

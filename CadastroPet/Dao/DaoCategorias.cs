@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Data;
 using System.Data.SqlClient;
@@ -25,9 +25,9 @@ namespace CadastroPet
                     if (aCategoria.Codigo == 0)
                     {
                         const string sql =
-                            "INSERT INTO Categoria(IDEspecie, Nome, PesoMedio, AlturaMedia, DataCad, UltAlt, CodUsu) " +
+                            "INSERT INTO Categoria(IDEspecie, Nome, PesoMedio, AlturaMedia) " +
                             "OUTPUT INSERTED.IDCategoria " +
-                            "VALUES(@idespecie, @nome, @pesomedio, @alturamedia, GETDATE(), GETDATE(), @codusu)";
+                            "VALUES(@idespecie, @nome, @pesomedio, @alturamedia)";
                         using (SqlCommand cmd = new SqlCommand(sql, cnn, tx))
                         {
                             AdicionarParametros(cmd, aCategoria);
@@ -38,8 +38,8 @@ namespace CadastroPet
                     {
                         const string sql =
                             "UPDATE Categoria SET IDEspecie = @idespecie, Nome = @nome, " +
-                            "PesoMedio = @pesomedio, AlturaMedia = @alturamedia, " +
-                            "UltAlt = GETDATE(), CodUsu = @codusu WHERE IDCategoria = @codigo";
+                            "PesoMedio = @pesomedio, AlturaMedia = @alturamedia " +
+                            "WHERE IDCategoria = @codigo";
                         using (SqlCommand cmd = new SqlCommand(sql, cnn, tx))
                         {
                             AdicionarParametros(cmd, aCategoria);
@@ -79,7 +79,7 @@ namespace CadastroPet
             altura.Scale = 2;
             altura.Value = Convert.ToDecimal(aCategoria.AlturaMedia);
 
-            cmd.Parameters.Add("@codusu", SqlDbType.Int).Value = aCategoria.CodigoUsuario;
+
         }
 
         public override string Excluir(object obj)
@@ -111,7 +111,7 @@ namespace CadastroPet
 
             const string sql =
                 "SELECT c.IDCategoria, c.IDEspecie, c.Nome, c.PesoMedio, c.AlturaMedia, " +
-                "       c.DataCad, c.UltAlt, c.CodUsu, e.Nome AS NomeEspecie " +
+                "       e.Nome AS NomeEspecie " +
                 "FROM Categoria AS c " +
                 "INNER JOIN Especies AS e ON e.IDEspecies = c.IDEspecie " +
                 "WHERE c.IDCategoria = @codigo";
@@ -131,9 +131,6 @@ namespace CadastroPet
                         aCategoria.NomeCategoria = dr.GetString(dr.GetOrdinal("Nome"));
                         aCategoria.PesoMedio = (float)dr.GetDecimal(dr.GetOrdinal("PesoMedio"));
                         aCategoria.AlturaMedia = (float)dr.GetDecimal(dr.GetOrdinal("AlturaMedia"));
-                        aCategoria.DataCadastro = dr.GetDateTime(dr.GetOrdinal("DataCad"));
-                        aCategoria.UltimaAtualizacao = dr.GetDateTime(dr.GetOrdinal("UltAlt"));
-                        aCategoria.CodigoUsuario = dr.GetInt32(dr.GetOrdinal("CodUsu"));
 
                         aCategoria.AEspecie = new Especies();
                         aCategoria.AEspecie.Codigo = dr.GetInt32(dr.GetOrdinal("IDEspecie"));
