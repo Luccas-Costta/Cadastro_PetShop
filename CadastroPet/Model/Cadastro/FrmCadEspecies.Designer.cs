@@ -99,6 +99,7 @@
             this.Controls.Add(this.lblEspecie);
             this.Controls.Add(this.txtEspecie);
             this.Name = "FrmCadEspecies";
+            this.Load += new System.EventHandler(this.FrmCadEspecies_Load);
             this.Controls.SetChildIndex(this.txtCodigo, 0);
             this.Controls.SetChildIndex(this.lblCodigo, 0);
             this.Controls.SetChildIndex(this.btnSair, 0);

@@ -118,7 +118,7 @@
 
         #endregion
 
-        private System.Windows.Forms.ListView listView1;
+        protected System.Windows.Forms.ListView listView1;
         protected System.Windows.Forms.Button btnPesquisar;
         protected System.Windows.Forms.Button btnExcluir;
         protected System.Windows.Forms.Button btnAlterar;

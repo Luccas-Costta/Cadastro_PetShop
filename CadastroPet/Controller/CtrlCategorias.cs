@@ -22,7 +22,7 @@ namespace CadastroPet.Controller
         }
         public override List<Object> Pesquisar(object obj)
         {
-            return null;
+            return new DaoCategoria().Pesquisar(obj);
         }
 
     }

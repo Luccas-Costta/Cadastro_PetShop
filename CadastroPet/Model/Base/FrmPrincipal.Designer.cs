@@ -53,9 +53,10 @@ namespace CadastroPet
             // menuStrip1
             // 
             this.menuStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
-            this.menuStrip1.Location = new System.Drawing.Point(0, 28);
+            this.menuStrip1.Location = new System.Drawing.Point(0, 24);
             this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(800, 24);
+            this.menuStrip1.Padding = new System.Windows.Forms.Padding(4, 2, 0, 2);
+            this.menuStrip1.Size = new System.Drawing.Size(600, 24);
             this.menuStrip1.TabIndex = 0;
             this.menuStrip1.Text = "menuStrip1";
             // 
@@ -82,7 +83,8 @@ namespace CadastroPet
             this.sairToolStripMenuItem});
             this.menuStrip2.Location = new System.Drawing.Point(0, 0);
             this.menuStrip2.Name = "menuStrip2";
-            this.menuStrip2.Size = new System.Drawing.Size(800, 28);
+            this.menuStrip2.Padding = new System.Windows.Forms.Padding(4, 2, 0, 2);
+            this.menuStrip2.Size = new System.Drawing.Size(600, 24);
             this.menuStrip2.TabIndex = 3;
             this.menuStrip2.Text = "menuStrip2";
             // 
@@ -93,27 +95,27 @@ namespace CadastroPet
             this.categoriasToolStripMenuItem,
             this.especiesToolStripMenuItem});
             this.cadastroToolStripMenuItem.Name = "cadastroToolStripMenuItem";
-            this.cadastroToolStripMenuItem.Size = new System.Drawing.Size(82, 24);
+            this.cadastroToolStripMenuItem.Size = new System.Drawing.Size(66, 20);
             this.cadastroToolStripMenuItem.Text = "Cadastro";
             // 
             // petsToolStripMenuItem
             // 
             this.petsToolStripMenuItem.Name = "petsToolStripMenuItem";
-            this.petsToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.petsToolStripMenuItem.Size = new System.Drawing.Size(130, 22);
             this.petsToolStripMenuItem.Text = "Pets";
             this.petsToolStripMenuItem.Click += new System.EventHandler(this.petsToolStripMenuItem_Click);
             // 
             // categoriasToolStripMenuItem
             // 
             this.categoriasToolStripMenuItem.Name = "categoriasToolStripMenuItem";
-            this.categoriasToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.categoriasToolStripMenuItem.Size = new System.Drawing.Size(130, 22);
             this.categoriasToolStripMenuItem.Text = "Categorias";
             this.categoriasToolStripMenuItem.Click += new System.EventHandler(this.categoriasToolStripMenuItem_Click);
             // 
             // especiesToolStripMenuItem
             // 
             this.especiesToolStripMenuItem.Name = "especiesToolStripMenuItem";
-            this.especiesToolStripMenuItem.Size = new System.Drawing.Size(224, 26);
+            this.especiesToolStripMenuItem.Size = new System.Drawing.Size(130, 22);
             this.especiesToolStripMenuItem.Text = "Especies";
             this.especiesToolStripMenuItem.Click += new System.EventHandler(this.especiesToolStripMenuItem_Click);
             // 
@@ -124,32 +126,32 @@ namespace CadastroPet
             this.levaETrásToolStripMenuItem,
             this.clínicaToolStripMenuItem});
             this.lançamentosToolStripMenuItem.Name = "lançamentosToolStripMenuItem";
-            this.lançamentosToolStripMenuItem.Size = new System.Drawing.Size(110, 24);
+            this.lançamentosToolStripMenuItem.Size = new System.Drawing.Size(90, 20);
             this.lançamentosToolStripMenuItem.Text = "Lançamentos";
             this.lançamentosToolStripMenuItem.Click += new System.EventHandler(this.lançamentosToolStripMenuItem_Click);
             // 
             // atendimentoToolStripMenuItem
             // 
             this.atendimentoToolStripMenuItem.Name = "atendimentoToolStripMenuItem";
-            this.atendimentoToolStripMenuItem.Size = new System.Drawing.Size(179, 26);
+            this.atendimentoToolStripMenuItem.Size = new System.Drawing.Size(144, 22);
             this.atendimentoToolStripMenuItem.Text = "Atendimento";
             // 
             // levaETrásToolStripMenuItem
             // 
             this.levaETrásToolStripMenuItem.Name = "levaETrásToolStripMenuItem";
-            this.levaETrásToolStripMenuItem.Size = new System.Drawing.Size(179, 26);
+            this.levaETrásToolStripMenuItem.Size = new System.Drawing.Size(144, 22);
             this.levaETrásToolStripMenuItem.Text = "Leva e Trás";
             // 
             // clínicaToolStripMenuItem
             // 
             this.clínicaToolStripMenuItem.Name = "clínicaToolStripMenuItem";
-            this.clínicaToolStripMenuItem.Size = new System.Drawing.Size(179, 26);
+            this.clínicaToolStripMenuItem.Size = new System.Drawing.Size(144, 22);
             this.clínicaToolStripMenuItem.Text = "Clínica";
             // 
             // relatóriosToolStripMenuItem
             // 
             this.relatóriosToolStripMenuItem.Name = "relatóriosToolStripMenuItem";
-            this.relatóriosToolStripMenuItem.Size = new System.Drawing.Size(90, 24);
+            this.relatóriosToolStripMenuItem.Size = new System.Drawing.Size(71, 20);
             this.relatóriosToolStripMenuItem.Text = "Relatórios";
             // 
             // outrosToolStripMenuItem
@@ -159,43 +161,44 @@ namespace CadastroPet
             this.agendaToolStripMenuItem,
             this.compromissosToolStripMenuItem});
             this.outrosToolStripMenuItem.Name = "outrosToolStripMenuItem";
-            this.outrosToolStripMenuItem.Size = new System.Drawing.Size(67, 24);
+            this.outrosToolStripMenuItem.Size = new System.Drawing.Size(55, 20);
             this.outrosToolStripMenuItem.Text = "Outros";
             this.outrosToolStripMenuItem.Click += new System.EventHandler(this.outrosToolStripMenuItem_Click);
             // 
             // calculadoraToolStripMenuItem
             // 
             this.calculadoraToolStripMenuItem.Name = "calculadoraToolStripMenuItem";
-            this.calculadoraToolStripMenuItem.Size = new System.Drawing.Size(190, 26);
+            this.calculadoraToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
             this.calculadoraToolStripMenuItem.Text = "Calculadora";
             // 
             // agendaToolStripMenuItem
             // 
             this.agendaToolStripMenuItem.Name = "agendaToolStripMenuItem";
-            this.agendaToolStripMenuItem.Size = new System.Drawing.Size(190, 26);
+            this.agendaToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
             this.agendaToolStripMenuItem.Text = "Agenda";
             // 
             // compromissosToolStripMenuItem
             // 
             this.compromissosToolStripMenuItem.Name = "compromissosToolStripMenuItem";
-            this.compromissosToolStripMenuItem.Size = new System.Drawing.Size(190, 26);
+            this.compromissosToolStripMenuItem.Size = new System.Drawing.Size(154, 22);
             this.compromissosToolStripMenuItem.Text = "Compromissos";
             // 
             // sairToolStripMenuItem
             // 
             this.sairToolStripMenuItem.Name = "sairToolStripMenuItem";
-            this.sairToolStripMenuItem.Size = new System.Drawing.Size(48, 24);
+            this.sairToolStripMenuItem.Size = new System.Drawing.Size(38, 20);
             this.sairToolStripMenuItem.Text = "Sair";
             this.sairToolStripMenuItem.Click += new System.EventHandler(this.sairToolStripMenuItem_Click);
             // 
             // FrmPrincipal
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(800, 450);
+            this.ClientSize = new System.Drawing.Size(600, 366);
             this.Controls.Add(this.menuStrip1);
             this.Controls.Add(this.menuStrip2);
             this.MainMenuStrip = this.menuStrip1;
+            this.Margin = new System.Windows.Forms.Padding(2, 2, 2, 2);
             this.Name = "FrmPrincipal";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.FrmPrincipal_Load);
